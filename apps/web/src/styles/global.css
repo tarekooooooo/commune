@@ -2424,6 +2424,8 @@ button.side-link {
   overflow: auto;
   /* Lets a phone pinch to zoom and drag around a zoomed picture. */
   touch-action: pinch-zoom pan-x pan-y;
+  /* Snaps the picture back if a swipe down is released before it goes far enough to close. */
+  transition: transform 0.2s ease, opacity 0.2s ease;
 }
 /* margin: auto centres the picture and still lets a zoomed one scroll from its top-left corner. */
 .viewer-img {
